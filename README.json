@@ -41,7 +41,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-10-31T13:26:26Z",
-                "open_issues": 38,
+                "open_issues": 39,
                 "owner": "reuseman",
                 "repo": "flashcards-obsidian",
                 "stars": 1122,
@@ -405,7 +405,7 @@
                     "open_issues": 215,
                     "owner": "deathau",
                     "repo": "markdownload",
-                    "stars": 4065,
+                    "stars": 4064,
                     "topics": [
                       "chrome-extension",
                       "edge-extension",
@@ -564,11 +564,11 @@
                     "id": 387213208,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T16:24:01Z",
-                    "open_issues": 17,
+                    "last_commit": "2026-11-30T01:52:00Z",
+                    "open_issues": 22,
                     "owner": "jackyzha0",
                     "repo": "quartz",
-                    "stars": 13641,
+                    "stars": 13642,
                     "topics": [
                       "digital-garden",
                       "networked-thought",
@@ -914,10 +914,10 @@
                     "language": "TypeScript",
                     "license": "AGPL-3.0",
                     "last_commit": "2026-11-09T03:53:01Z",
-                    "open_issues": 192,
+                    "open_issues": 191,
                     "owner": "SilentVoid13",
                     "repo": "Templater",
-                    "stars": 5417,
+                    "stars": 5422,
                     "topics": [
                       "obsidian-md",
                       "obsidian-plugin"
@@ -938,10 +938,10 @@
                     "language": "TypeScript",
                     "license": "AGPL-3.0",
                     "last_commit": "2026-11-09T03:53:01Z",
-                    "open_issues": 192,
+                    "open_issues": 191,
                     "owner": "SilentVoid13",
                     "repo": "Templater",
-                    "stars": 5417,
+                    "stars": 5422,
                     "topics": [
                       "obsidian-md",
                       "obsidian-plugin"
@@ -1506,10 +1506,10 @@
                 "language": "CSS",
                 "license": "MIT",
                 "last_commit": "2026-11-12T18:09:03Z",
-                "open_issues": 182,
+                "open_issues": 183,
                 "owner": "kepano",
                 "repo": "obsidian-minimal",
-                "stars": 5834,
+                "stars": 5843,
                 "topics": [
                   "dark-mode",
                   "dark-theme",
@@ -2430,7 +2430,7 @@
                 "id": 326867159,
                 "language": "CSS",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:07:22Z",
+                "last_commit": "2026-11-29T06:32:44Z",
                 "open_issues": 17,
                 "owner": "ThePharaohArt",
                 "repo": "Obsidian-CyberGlow",
@@ -2686,7 +2686,7 @@
                 "id": 458797648,
                 "language": "CSS",
                 "license": "MIT",
-                "last_commit": "2026-11-09T00:33:42Z",
+                "last_commit": "2026-11-30T00:35:42Z",
                 "open_issues": 13,
                 "owner": "caro401",
                 "repo": "royal-velvet",
@@ -2729,7 +2729,7 @@
                     "open_issues": 47,
                     "owner": "community-archive",
                     "repo": "obsidian-style-settings",
-                    "stars": 2603,
+                    "stars": 2605,
                     "topics": [
                       "obsidian-plugin"
                     ]
@@ -2948,7 +2948,7 @@
                         "open_issues": 23,
                         "owner": "obsidianmd",
                         "repo": "obsidian-sample-plugin",
-                        "stars": 4794,
+                        "stars": 4801,
                         "topics": [
                           "obsidian",
                           "obsidian-md",
@@ -2974,7 +2974,7 @@
                         "open_issues": 20,
                         "owner": "obsidianmd",
                         "repo": "obsidian-api",
-                        "stars": 2358,
+                        "stars": 2359,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T06:53:30.936Z"
@@ -2996,7 +2996,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:40:52.252Z",
+    "last_updated": "2026-11-30T04:07:38.610Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕶️ Awesome stuff for Obsidian",
